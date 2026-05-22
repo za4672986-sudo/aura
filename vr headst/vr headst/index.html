@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Premium Digital Agency</title>
+    <meta name="description"
+        content="Aura is a high-end digital agency delivering futuristic, elegant, and clean digital solutions. Inspired by Apple aesthetics.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter and Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Spline Viewer -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.0/build/spline-viewer.js"></script>
+</head>
+
+<body>
+    <canvas id="hero-canvas"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">AURA</div>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#portfolio">Work</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-login">Login</button>
+                <button class="btn-cta">Get Started</button>
+            </div>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="reveal-text">Designing the <span class="gradient-text">Future</span>.</h1>
+                    <p class="hero-subtitle">We craft premium digital experiences for forward-thinking brands. Minimal,
+                        futuristic, elegant.</p>
+                    <div class="hero-btns">
+                        <button class="btn-primary">Explore Our Work</button>
+                        <button class="btn-secondary">Watch Showreel</button>
+                    </div>
+                </div>
+                <div class="hero-robot-container">
+                    <spline-viewer url="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"></spline-viewer>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <p>Scroll to explore</p>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <div class="section-header">
+                <span class="eyebrow">Expertise</span>
+                <h2>Premium Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass">
+                    <div class="card-icon">⚡</div>
+                    <h3>Digital Strategy</h3>
+                    <p>Elevating brands through cinematic narratives and strategic design systems.</p>
+                    <div class="card-reflection"></div>
+                </div>
+                <div class="service-card glass">
+                    <div class="card-icon">💎</div>
+                    <h3>Product Design</h3>
+                    <p>Ultra-modern UI/UX that feels like 2026. Clean, intuitive, and luxurious.</p>
+                    <div class="card-reflection"></div>
+                </div>
+                <div class="service-card glass">
+                    <div class="card-icon">🚀</div>
+                    <h3>Development</h3>
+                    <p>High-performance web applications built with precision and futuristic tech.</p>
+                    <div class="card-reflection"></div>
+                </div>
+                <div class="service-card glass">
+                    <div class="card-icon">🎨</div>
+                    <h3>Graphic Design</h3>
+                    <p>Bespoke visual assets, premium typography, and high-end brand identity design.</p>
+                    <div class="card-reflection"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio">
+            <div class="section-header">
+                <span class="eyebrow">Portfolio</span>
+                <h2>Selected Works</h2>
+            </div>
+            <div class="portfolio-gallery">
+                <div class="portfolio-item glass">
+                    <img src="https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=1000"
+                        alt="Work 1">
+                    <div class="portfolio-overlay">
+                        <h3>Chronos App</h3>
+                        <p>Luxury Watch Interface</p>
+                    </div>
+                </div>
+                <div class="portfolio-item glass">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&q=80&w=1000"
+                        alt="Work 2">
+                    <div class="portfolio-overlay">
+                        <h3>Lumina UI</h3>
+                        <p>Next-gen Dashboard</p>
+                    </div>
+                </div>
+                <div class="portfolio-item glass">
+                    <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&q=80&w=1000"
+                        alt="Work 3">
+                    <div class="portfolio-overlay">
+                        <h3>Sphere Pay</h3>
+                        <p>Futuristic Fintech</p>
+                    </div>
+                </div>
+                <div class="portfolio-item glass">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1000"
+                        alt="Work 4">
+                    <div class="portfolio-overlay">
+                        <h3>Vortex VR</h3>
+                        <p>Hardware Landing Page</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing">
+            <div class="section-header">
+                <h2>Investment</h2>
+            </div>
+            <div class="pricing-container">
+                <div class="pricing-card glass neon-border">
+                    <h3>Bespoke</h3>
+                    <div class="price">Starting at $10k</div>
+                    <ul>
+                        <li>Custom Strategy</li>
+                        <li>High-end UI Design</li>
+                        <li>Full Development</li>
+                        <li>Cinematic Assets</li>
+                    </ul>
+                    <button class="btn-primary">Book an Intake</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials">
+            <div class="section-header">
+                <h2>Voices of Excellence</h2>
+            </div>
+            <div class="testimonial-slider glass">
+                <div class="testimonial-card">
+                    <p>"The design language AURA crafted for us is simply breathtaking. It feels years ahead of the
+                        competition."</p>
+                    <div class="author">
+                        <span class="name">Marcus Chen</span>
+                        <span class="role">Founder, Nexus Tech</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Auth UI (Modal Style) -->
+        <div id="auth-modal" class="modal glass">
+            <div class="modal-content">
+                <button class="close-modal">&times;</button>
+                <h2>Welcome Back</h2>
+                <form id="login-form">
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit" class="btn-primary">Sign In</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <footer id="contact">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Ready to build the future?</h2>
+                    <p>Let's create something legendary together.</p>
+                </div>
+                <form id="contact-form" class="glass">
+                    <div class="form-group">
+                        <input type="text" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us about your vision" rows="5"></textarea>
+                    </div>
+                    <button type="submit" class="btn-cta">Send Message</button>
+                </form>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AURA DIGITAL. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- AURA AI Assistant Widget -->
+    <div id="ai-widget">
+        <div class="ai-trigger glass">
+            <div class="ai-logo-container">
+                <!-- AURA AI SVG Logo (Simplified from aigent.txt) -->
+                <svg viewBox="0 0 200 200" class="ai-logo">
+                    <defs>
+                        <linearGradient id="aiGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#0066FF" />
+                            <stop offset="100%" stop-color="#00CCFF" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="100" fill="url(#aiGradient)" fill-opacity="0.2" />
+                    <circle cx="100" cy="100" r="50" fill="url(#aiGradient)" class="animate-pulse" />
+                </svg>
+            </div>
+            <span>AURA AI</span>
+        </div>
+
+        <div class="ai-chat-container glass">
+            <div class="ai-chat-header">
+                <h3>AURA AI Assistant</h3>
+                <button class="close-ai">&times;</button>
+            </div>
+            <div id="ai-messages" class="ai-messages">
+                <div class="ai-message bot">
+                    Hello! I am AURA AI. How can I assist you with your premium digital strategy today?
+                </div>
+            </div>
+            <div class="ai-suggestions">
+                <button class="ai-suggest-btn">Our Services</button>
+                <button class="ai-suggest-btn">Pricing</button>
+                <button class="ai-suggest-btn">Book Intake</button>
+            </div>
+            <form id="ai-input-form">
+                <input type="text" placeholder="Ask AURA..." id="ai-input">
+                <button type="submit" class="ai-send">
+                    <ArrowUp class="w-4 h-4">↑</ArrowUp>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dependencies -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
